@@ -30,7 +30,7 @@
  *
  * TICK(); system(str); TOCK();
  *
- * Then heap memory is freed so avoid leaking the command string.
+ * Then heap memory is freed to avoid leaking the command string.
  *
  * Jeff Gauthier - 2026.12.07
  ******************************************************************
