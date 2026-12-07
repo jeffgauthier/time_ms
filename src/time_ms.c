@@ -25,7 +25,7 @@
  * argv[2] = "-l"
  * argv[3] = "my_folder"
  * 
- * str = "ls -l my_folder" (all args execpt argv[0])
+ * str = "ls -l my_folder" (all args except argv[0])
  *     = argv[1] + " " + argv[2] + " " + argv[3] + "\0" 
  *
  * TICK(); system(str); TOCK();
