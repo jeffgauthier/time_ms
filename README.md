@@ -26,6 +26,7 @@ argv[1] + " " + argv[2] + " " + argv[3] + "\0"
 Then arguments are concatenated to this string one by one.
 
 After that, the command is run via `system()` enclosed in a clock time macro (see `src/time_ms.c` define lines). 
+```
 TICK(); system(str); TOCK();
 ```
 Then heap memory is freed so avoid leaking the command string.
