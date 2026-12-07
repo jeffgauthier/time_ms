@@ -1,11 +1,18 @@
 # time_ms
 My own implementation of a Unix "time"-like command, done mostly for C learning purposes.
 
+# Usage
+```
+git clone [this repo]
+cd time_ms; make
+./time.ms [some_command]
+```
+
 # How it works
 Basically, this program concatenates `argv[]` (except `argv[0]`, which contains the program name) in a string whose exact size memory is allocated to the heap, incl. whitespace between args and a null terminator to the last arg.
 This string is then passed to `system()`, which I enclosed in a millisecond timer macro.
 
-Example: 
+# Example 
 ```
 time_ms ls -l my_folder
 ```
@@ -30,13 +37,4 @@ After that, the command is run via `system()` enclosed in a clock time macro (se
 TICK(); system(str); TOCK();
 ```
 Then heap memory is freed so avoid leaking the command string.
-
-# Usage
-
-```
-git clone [this repo]
-cd time_ms
-make
-./time.ms [some_command]
-```
 
